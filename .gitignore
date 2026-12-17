@@ -1,0 +1,8 @@
+tools/
+transcripts.tar.gz
+*.jsonl
+grade-*.json
+kit-check.json
+submit.json
+worker-task-prompt.md
+submission_receipt.md
